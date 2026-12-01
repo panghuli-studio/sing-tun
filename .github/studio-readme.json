@@ -1,0 +1,17 @@
+{
+  "title": "sing-tun",
+  "description": "Panghuli Studio fork · MetaCubeX/sing-tun",
+  "navigation": {
+    "Overview": "#overview",
+    "Issues": "https://github.com/panghuli-studio/sing-tun/issues",
+    "Support": "#support"
+  },
+  "private": false,
+  "badges": [
+    {
+      "label": "Upstream",
+      "image": "https://img.shields.io/badge/upstream-MetaCubeX%2Fsing--tun-8b5cf6?style=flat-square",
+      "url": "https://github.com/MetaCubeX/sing-tun"
+    }
+  ]
+}
