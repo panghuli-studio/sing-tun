@@ -1,6 +1,6 @@
 # Fork patches
 
-Upstream base: `MetaCubeX/sing-tun` tag `v0.4.29` (`e454d9c`). Consumed only by `panghuli-studio/mihomo`, which pins an exact commit of `dev` with a `replace` directive.
+Upstream base: `MetaCubeX/sing-tun@meta` at `28b73db26483ea2360c2890c510d1737fc4bf5cc` (after `v0.4.29`). Consumed only by `panghuli-studio/mihomo`, which pins an exact commit of `dev` with a `replace` directive.
 
 | Patch | Reason | Reference | Status |
 | --- | --- | --- | --- |
